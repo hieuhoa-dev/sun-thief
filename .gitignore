@@ -1,0 +1,6 @@
+node_modules/
+# local render/test scratch
+.dev/
+dev.html
+package.json
+package-lock.json
