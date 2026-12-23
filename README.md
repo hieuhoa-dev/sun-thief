@@ -1,8 +1,18 @@
 # Sun Thief
 
+![A fox in a red racing plane towing a caged sun over a sea of clouds at sunset](docs/fox.jpg)
+
 A 67-second animated sky chase, drawn live in the browser with [three.js](https://threejs.org). A fox in a red racing plane steals the last light in the sky, and a masked sky serpent wants it back.
 
-Everything is made in code: models, clouds, art styles, camera work and the synthesised score. There are no image, model or audio files.
+Everything is made in code: models, clouds, art styles, camera work and the synthesised score. The film loads no image, model or audio files; the pictures below are frames from it.
+
+## Stills
+
+| | |
+|---|---|
+| ![The serpent chasing the small red plane above the clouds](docs/serpent.jpg)<br>Sunset poster | ![The plane flying between stone pillars in black and white ink](docs/ink.jpg)<br>Manga ink |
+| ![Split screen of the fox, the serpent's eye and the caged sun](docs/panels.jpg)<br>Three panels, three styles | ![The serpent coiling below the climbing plane, seen from above in halftone dots](docs/riso.jpg)<br>Halftone print |
+| ![The caged sun seen from inside the serpent's mouth, framed by teeth](docs/jaws.jpg)<br>Star atlas, from inside the jaws | ![The serpent and the tiny plane flying towards a huge painted sun](docs/sunrise.jpg)<br>Impressionist sunrise |
 
 ## Run it
 
